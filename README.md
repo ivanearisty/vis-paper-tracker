@@ -21,6 +21,7 @@ A Python tool that automatically tracks the online availability of IEEE VIS 2025
 - **Session Tracking**: Captures conference session information
 - **Progress Logging**: Optional detailed logging with statistics
 - **Data Export**: JSON index and CSV files for analysis
+- **Analysis Tools**: Built-in author analysis with statistics and visualizations
 - **Incremental Updates**: Tracks discovery dates and maintains search history
 - **Robust Progress Saving**: Saves progress every 10 papers to prevent data loss
 - **Data Cleaning**: Built-in author name formatting and encoding issue fixes
@@ -167,6 +168,7 @@ After setup, your project directory will look like this:
 ```
 vis-paper-tracker/
 ├── vis_paper_tracker.py       # Main script
+├── analyze_authors.py          # Author analysis and visualization script
 ├── vis2025_papers.json         # Seed data (created by --scrape)
 ├── paper_tracking_data/        # Live tracking database
 │   ├── paper_index.json        # Detailed search results
@@ -187,6 +189,70 @@ vis-paper-tracker/
 6. **Progress Saving**: Automatically saves progress every 10 papers to prevent data loss
 7. **Abstract Storage**: Keeps the longest abstract found across sources
 8. **Progress Logging**: Optional detailed logging with paper type and session statistics
+
+## Data Analysis
+
+The tracker includes analysis scripts to explore patterns in the collected data:
+
+### Author Analysis
+
+Analyze authorship patterns with the included `analyze_authors.py` script:
+
+```bash
+# Basic author analysis
+python3 analyze_authors.py
+
+# Show distribution statistics
+python3 analyze_authors.py --stats-only
+
+# Generate histogram (requires matplotlib)
+pip3 install matplotlib numpy
+python3 analyze_authors.py --histogram
+
+# Top 10 authors with interactive plot
+python3 analyze_authors.py --top-n 10 --histogram --show-plot
+```
+
+**Sample Output:**
+```
+TOP AUTHORS BY PAPER COUNT
+- Kwan-Liu Ma: 8 papers (7 full, 1 short) - 24 collaborators
+- Huamin Qu: 8 papers (7 full, 1 short) - 35 collaborators
+- Cindy Xiong Bearfield: 8 papers (5 full, 3 short) - 31 collaborators
+
+PAPER COUNT DISTRIBUTION
+- 1 paper: 886 authors (82.1%)
+- 2 papers: 131 authors (12.1%)
+- 3+ papers: 62 authors (5.8%)
+```
+
+**Outputs:**
+- Console report with top authors and collaboration statistics
+- `author_analysis.csv` - Detailed spreadsheet with all authors
+- `author_histogram.png` - Visual distribution chart
+
+### Analysis Options
+
+```bash
+# Analysis script options
+python3 analyze_authors.py --help
+
+# Key parameters:
+--top-n 20              # Number of top authors to show
+--histogram             # Generate visual histogram
+--stats-only           # Show statistics without full report
+--csv filename.csv      # Custom CSV output filename
+--hist-file plot.png    # Custom histogram filename
+--show-plot            # Display plot interactively
+```
+
+### Custom Analysis
+
+The tracking data is stored in standard JSON/CSV formats, making it easy to:
+- Import into R, Python pandas, or Excel for custom analysis
+- Create visualizations with your preferred tools
+- Analyze collaboration networks, temporal patterns, or subject areas
+- Compare productivity across institutions or research groups
 
 ## Troubleshooting
 

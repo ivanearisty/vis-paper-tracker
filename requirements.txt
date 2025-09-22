@@ -1,8 +1,10 @@
-# IEEE VIS 2025 Paper Tracker Dependencies
+# VIS Paper Tracker Dependencies
 # Install with: pip3 install -r requirements.txt
 
-# Web scraping and HTML parsing
-beautifulsoup4>=4.9.0
+# Core dependencies
+beautifulsoup4>=4.9.0  # Web scraping and HTML parsing
+requests>=2.25.0       # HTTP requests for API calls and web scraping
 
-# HTTP requests for API calls and web scraping
-requests>=2.25.0
+# Optional dependencies for analysis scripts
+matplotlib>=3.0.0      # For generating histograms and plots (optional)
+numpy>=1.19.0         # For statistical calculations (optional)
