@@ -1,0 +1,2032 @@
+[
+  {
+    "title": "âThey Arenât Built For Meâ: An Exploratory Study of Strategies for Measurement of Graphical Primitives in Tactile Graphics",
+    "authors": "Areen Khalaila, Lane Harrison, Nam Wook Kim, Dylan Cashman",
+    "session": "2:00pm - 3:15pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "ReVISit 2: A Full Experiment Life Cycle User Study Framework",
+    "authors": "Zach Cutler, Jack Wilburn, Hilson Shrestha, Yiren Ding, Brian Bollen, Khandaker Abrar Nadib, Tingying He, Andrew McNutt, Lane Harrison, Alexander Lex",
+    "session": "2:00pm - 3:15pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Beyond Problem Solving: Framing and ProblemâSolution Co-Evolution in Data Visualization Design",
+    "authors": "Paul Parsons, Prakash Chandra Shukla",
+    "session": "2:00pm - 3:15pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Causality-based Visual Analytics of Sentiment Contagion in Social Media Topics",
+    "authors": "Renzhong Li, Yuchen Lin, Shuainan Ye, Buwei Zhou, Zhining Kang, Tai-Quan Peng, Wenhao Fu, Yingcai Wu, Tan Tang",
+    "session": "3:45pm - 5:00pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "NLI4VolVis: Natural Language Interaction for Volume Visualization via LLM Multi-Agents and Editable 3D Gaussian Splatting",
+    "authors": "Kuangshi Ai, Kaiyuan Tang, Chaoli Wang",
+    "session": "3:45pm - 5:00pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Toward a Logic of Generalization about Visualization as a Decision Aid",
+    "authors": "Alex Kale",
+    "session": "11:15pm - 12:30pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "The Perils of Chart Deception: How Misleading Visualizations Affect Vision-Language Models",
+    "authors": "Ridwan Mahbub, Mohammed Saidul Islam, Md Tahmid Rahman Laskar, Mizanur Rahman, Mir Tafseer Nayeem, Enamul Hoque",
+    "session": "11:15pm - 12:30pm (CET)",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "ConceptViz: A Visual Analytics Approach for Exploring Concepts in Large Language Models",
+    "authors": "Haoxuan Li, Zhen Wen, Qiqi Jiang, Chenxiao Li, Yuwei Wu, Yuchen Yang, Yiyao Wang, Xiuqi Huang, Minfeng Zhu, Wei Chen",
+    "session": "VA for AI [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "OW-CLIP: Data-Efficient Visual Supervision for Open-World Object Detection via Human-AI Collaboration",
+    "authors": "Junwen Duan, Wei Xue, Ziyao Kang, Shixia Liu, Jiazhi Xia",
+    "session": "VA for AI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visual Analytics Using Tensor Unified Linear Comparative Analysis",
+    "authors": "Naoki Okami, Kazuki Miyake, Takanori Fujiwara, Naohisa Sakamoto, Jorji Nonaka",
+    "session": "VA for AI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Simulation-based Approach for Quantifying the Impact of Interactive Label Correction for Machine Learning",
+    "authors": "Zhen Li, Weikai Yang, Jun Yuan, Jing Wu, Changjian Chen, Yao Ming, Fan Yang, Hui Zhang, Shixia Liu",
+    "session": "VA for AI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "An In-Situ Visual Analytics Framework for Deep Neural Networks",
+    "authors": "Guan Li, Junpeng Wang, Yang Wang, Guihua Shan, Ying Zhao",
+    "session": "VA for AI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VISTA: A Visual Analytics Framework to Enhance Foundation Model-Generated Data Labels",
+    "authors": "Xiwei Xuan, Xiaoqi Wang, Wenbin He, Jorge Piazentin Ono, Liang Gou, Kwan-Liu Ma, Liu Ren",
+    "session": "VA for AI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "CrossSet: Unveiling the Complex Interplay of Two Set-typed Dimensions in Multivariate Data",
+    "authors": "Kresimir Matkovic, Rainer Splechtna, Denis Gracanin, Helwig Hauser",
+    "session": "Multivariate and Time [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "RelMap: Reliable Spatiotemporal Sensor Data Visualization via Imputative Spatial Interpolation",
+    "authors": "Juntong Chen, Huayuan Ye, He Zhu, Siwei Fu, Changbo Wang, Chenhui Li",
+    "session": "Multivariate and Time [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "EventBox: A Novel Visual Encoding for Interactive Analysis of Temporal and Multivariate Attributes in Event Sequences",
+    "authors": "Luis Montana Gonzalez, Jessica Magallanes, Miguel A Juarez, Suzanne Mason, Andrew Narracott, Lindsey van Gemeren, Steven Wood, Maria-Cruz Villa-Uriol",
+    "session": "Multivariate and Time [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Continuous Scatterplot and Image Moments for Time-Varying Bivariate Field Analysis of Electronic Structure Evolution",
+    "authors": "Mohit Sharma, Talha Bin Masood, Nanna Holmgaard List, Ingrid Hotz, Vijay Natarajan",
+    "session": "Multivariate and Time [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TimeLighting: Guided Exploration of 2D Temporal Network Projections",
+    "authors": "Velitchko Filipov, Davide Ceneda, Daniel Archambault, Alessio Arleo",
+    "session": "Multivariate and Time [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Uncertainty-aware Spectral Visualization",
+    "authors": "Marina Evers, Daniel Weiskopf",
+    "session": "Multivariate and Time [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "PixelatedScatter: Arbitrary-level Visual Abstraction for Large-scale Multiclass Scatterplots",
+    "authors": "Ziheng Guo, Tianxiang Wei, Zeyu Li, Lianghao Zhang, Sisi Li, Jiawan Zhang",
+    "session": "Dastardly Dashboards [Full Papers + 1 Short Paper]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "MisVisFix: An Interactive Dashboard for Detecting, Explaining, and Correcting Misleading Visualizations using Large Language Models",
+    "authors": "Amit Kumar Das, Klaus Mueller",
+    "session": "Dastardly Dashboards [Full Papers + 1 Short Paper]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Dashboard Vision: Using Eye-Tracking to Understand and Predict Dashboard Viewing Behaviors",
+    "authors": "Manling Yang, Yihan Hou, Ling Li, Remco Chang, Wei Zeng",
+    "session": "Dastardly Dashboards [Full Papers + 1 Short Paper]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Drillboards: Adaptive Visualization Dashboards for Dynamic Personalization of Visualization Experiences",
+    "authors": "Sungbok Shin, Inyoup Na, Niklas Elmqvist",
+    "session": "Dastardly Dashboards [Full Papers + 1 Short Paper]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "From Dashboard Zoo to Census: A Case Study with Tableau Public",
+    "authors": "Arjun Srinivasan, Joanna Purich, Michael Correll, Leilani Battle, Vidya Setlur, Anamaria Crisan",
+    "session": "Dastardly Dashboards [Full Papers + 1 Short Paper]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Watering the Future: Assessing a Visualization Design for Accessible Comprehension of Water Management",
+    "authors": "Sarah Yuniar, Yuya Kawakami, Logan Ga-sing Tang, Kwan-Liu Ma",
+    "session": "Dastardly Dashboards [Full Papers + 1 Short Paper]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "âMapping What I Feelâ: Understanding Affective Geovisualization Design Through the Lens of People-Place Relationships",
+    "authors": "Xingyu Lan, Yutong Yang, Yifan Wang",
+    "session": "Maps & Spatial Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Unveiling the Visual Rhetoric of Persuasive Cartography: A Case Study of the Design of Octopus Maps",
+    "authors": "Daocheng Lin, Yifan Wang, Yutong Yang, Xingyu Lan",
+    "session": "Maps & Spatial Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "How do Data Journalists Design Maps to Tell Stories?",
+    "authors": "Arlindo Gomes, Emilly Brito, Luiz Morais, Nivan Ferreira",
+    "session": "Maps & Spatial Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Algorithmically-Assisted Schematic Transit Map Design: A System and Algorithmic Core for Fast Layout Iteration",
+    "authors": "Thomas van Dijk, Soeren Terziadis",
+    "session": "Maps & Spatial Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Algorithms for Consistent Dynamic Labeling of Maps With a Time-Slider Interface",
+    "authors": "Annika Bonerath, Anne Driemel, Jan-Henrik Haunert, Herman Haverkort, Elmar Langetepe, Benjamin Niedermann",
+    "session": "Maps & Spatial Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Volume-Based Space-Time Cube for Large-Scale Continuous Spatial Time Series",
+    "authors": "Zikun Deng, Jiabao Huang, Chenxi Ruan, Jialing Li, Shaowu Gao, Yi Cai",
+    "session": "Maps & Spatial Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Evaluating judgements of spatial correlation in visual displays of scalar field distributions",
+    "authors": "Yayan Zhao, Matthew Berger",
+    "session": "Encoding and Comprehension (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Using Tactile Charts to Support Comprehension and Learning of Complex Visualizations for Blind and Low Vision Individuals",
+    "authors": "Tingying He, Maggie McCracken, Daniel Hajas, Sarah Creem-Regehr, Alexander Lex",
+    "session": "Encoding and Comprehension (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Reframing Pattern: A Comprehensive Approach to a Composite Visual Variable",
+    "authors": "Tingying He, Jason Dykes, Petra Isenberg, Tobias Isenberg",
+    "session": "Encoding and Comprehension (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Perceiving Slope and Acceleration: Evidence for Variable Tempo Sampling in Pitch-Based Sonification of Functions",
+    "authors": "Danyang Fan, Walker Smith, Takako Fujioka, Chris Chafe, Sile OâModhrain, Diana Deutsch, Sean Follmer",
+    "session": "Encoding and Comprehension (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TiVy: Time Series Visual Summary for Scalable Visualization",
+    "authors": "Gromit Yeuk-Yin Chan, Luis Gustavo Nonato, Themis Palpanas, Claudio Silva, Juliana Freire",
+    "session": "Encoding and Comprehension (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Rigorous Behavior Assessment of CNNs Using a Data-Domain Sampling Regime",
+    "authors": "Shuning Jiang, Wei-Lun Chao, Daniel Haehn, Hanspeter Pfister, Jian Chen",
+    "session": "Encoding and Comprehension (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "MoE-INR: Implicit Neural Representation with Mixture-of-Experts for Time-Varying Volumetric Data Compression",
+    "authors": "Jun Han, Kaiyuan Tang, Chaoli Wang",
+    "session": "Fields, Fields, Fields [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Self-Supervised Continuous Colormap Recovery from a 2D Scalar Field Visualizations without a Legend",
+    "authors": "Hongxu Liu, Xinyu Chen, Haoyang Zheng, Manyi Li, Zhenfan Liu, Fumeng Yang, Yunhai Wang, Changhe Tu, Qiong Zeng",
+    "session": "Fields, Fields, Fields [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Distributed Neural Representation for Reactive In Situ Visualization",
+    "authors": "Qi Wu, Joseph A. Insley, Victor A. Mateevitsi, Silvio Rizzi, Michael E. Papka, Kwan-Liu Ma",
+    "session": "Fields, Fields, Fields [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Improving Neural Volume Rendering via Learning View-Dependent Integral Approximation",
+    "authors": "Yifan Wang, Jun Xu, Yuan Zeng, Yi Gong",
+    "session": "Fields, Fields, Fields [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "NeRF-CA: Dynamic Reconstruction of X-ray Coronary Angiography with Extremely Sparse-views",
+    "authors": "Kirsten W.H. Maas, Danny Ruijters, Anna Vilanova, Nicola Pezzotti",
+    "session": "Fields, Fields, Fields [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Stylizing Sparse-View 3D Scenes with Hierarchical Neural Representation",
+    "authors": "Yifan Wang, Ang Gao, Yi Gong, Yuan Zeng",
+    "session": "Fields, Fields, Fields [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Neighbourhood-Preserving Voronoi Treemaps",
+    "authors": "Patrick Paetzold, Rebecca Kehlbeck, Yumeng Xue, Bin Chen, Yunhai Wang, Oliver Deussen",
+    "session": "Of Trees and Treemaps [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Hierarchical Fuzzy-Cluster-Aware Grid Layout for Large-Scale Data",
+    "authors": "Yuxing Zhou, Changjian Chen, Zhiyang Shen, Jiangning Zhu, Jiashu Chen, Weikai Yang, Shixia Liu",
+    "session": "Of Trees and Treemaps [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Multi-field Visualization: Trait design and trait-induced merge trees",
+    "authors": "Danhua Lei, Jochen Jankowai, Petar Hristov, Hamish Carr, Leif Denby, Talha Bin Masood, Ingrid Hotz",
+    "session": "Of Trees and Treemaps [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "RuleExplorer: A Scalable Matrix Visualization for Understanding Tree Ensemble Classifiers",
+    "authors": "Zhen Li, Weikai Yang, Jun Yuan, Jing Wu, Changjian Chen, Yao Ming, Fan Yang, Hui Zhang, Shixia Liu",
+    "session": "Of Trees and Treemaps [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "SynthLens: Visual Analytics for Facilitating Multi-step Synthetic Route Design",
+    "authors": "Qipeng Wang, Rui Sheng, Shaolun Ruan, XiaofuJin, Chuhan Shi, Min Zhu",
+    "session": "Of Trees and Treemaps [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Interactive Discovery and Visualization of Process Trees",
+    "authors": "Wouter van der Heijden, Stef van den Elzen",
+    "session": "Of Trees and Treemaps [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Reflection on Data Storytelling Tools in the Generative AI Era from the Human-AI Collaboration Perspective",
+    "authors": "Haotian Li, Yun Wang, Huamin Qu",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "SimVecVis: A Dataset for Enhancing MLLMs in Visualization Understanding",
+    "authors": "Can Liu, Chunlin Da, Xiaoxiao Long, Yuxiao Yang, Yu Zhang, Yong WANG",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Towards Difficulty-Aware Analysis of Deep Neural Networks",
+    "authors": "Linhao Meng, Stef van den Elzen, Anna Vilanova",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "CLAImate: AI-Enabled Climate Change Communication through Personalized and Localized Narrative Visualizations",
+    "authors": "Mashrur Rashik, Jean-Daniel Fekete, Narges Mahyar",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "The Agentopia Times: Understanding and Mitigating Hallucinations in Multi-Agent LLM Systems via Data Journalism Gameplay",
+    "authors": "Yilin Lu, Shurui Du, Qianwen Wang",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Metric Design != Metric Behavior: Improving Metric Selection for the Unbiased Evaluation of Dimensionality Reduction",
+    "authors": "Jiyeon Bae, Hyeon Jeon, Jinwook Seo",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Does visualization help AI understand data?",
+    "authors": "Johnathan L Sun, Victoria R Li, Martin Wattenberg",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Semantic Pathway: An Interactive Visualization of Hidden States and Token Influence in LLMs",
+    "authors": "Mithilesh Kumar Singh, Klaus Mueller",
+    "session": "Visualization with/for/in AI [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Paraview-MCP: An Autonomous Visualization Agent with Direct Tool Use",
+    "authors": "Shusen Liu, Haichao Miao, Peer-Timo Bremer",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Uncertain Mode Surfaces in 3D Symmetric Second-Order Tensor Field Ensembles",
+    "authors": "Tim Gerrits",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Virtual Ray Sampling for Direct Volume Rendering using Hermite Interpolation",
+    "authors": "BalÃ¡zs CsÃ©bfalvi",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "SEG-RobustEye: Understanding medical image segmentation models",
+    "authors": "Andreea Melania Popa, Vidya Prasad, Tim J.M. Jaspers, Fons van der Sommen, Anna Vilanova",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Scope Meets Screen: Lessons Learned in Designing Composite Visualizations for Marksmanship Training Across Skill Levels",
+    "authors": "Emin Zerman, Jonas Carlsson, MÃ¥rten SjÃ¶strÃ¶m",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Interactive Visual Analytics of Carbon Cycle Science",
+    "authors": "Linh Pham, Kevin Hu, Minyoung Joo, Nathan Thomas White, Anthony Bloom, Krys Blackwood, Santiago V Lombeyda, Hillary Mushkin, Scott Davidoff",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Analyzing Time-Varying Scalar Fields using Piecewise-Linear Morse-Cerf Theory",
+    "authors": "Amritendu Shekhar Dhar, Apratim Chakraborty, Vijay Natarajan",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Volumetric Visualization of the Genome",
+    "authors": "Roxana Bujack, David Rogers, Cullen Roth, Eric Small, Banerjee Shounak, Vrinda Venu, Shawn Starkenburg, Christina R. Steadman",
+    "session": "Visualization for Science [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Grounded Generation of Embellished Bar Chart Ensuring Chart Integrity",
+    "authors": "Seon Gyeom Kim, Jae Young Choi, Yuseung Phillip Lee, Jaeryung Chung, Ryan Rossi, Jihyung Kil, Eunyee Koh, Tak Yeon Lee",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Visual Fingerprints for Detecting Data Characteristics",
+    "authors": "Meredith Siang-Yun Chou, Hans-JÃ¶rg Schulz",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Out of the Loop: Enhancing Documentation and Transparency in Causal Loop Diagrams to Capture Multiple Perspectives",
+    "authors": "Jessica Bou Nassar, Yu Xuan Yio, Nethara Athukorala, Simran, Songhai Fan, Cynthia A Huang, Lyn Bartram, Tim Dwyer, Sarah Goodwin",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "short"
+  },
+  {
+    "title": "Fast and Faithful Edge Bundling for Large and Complex Networks",
+    "authors": "Xingjue Jiang, Seok-Hee Hong, Amyra Meidiana, Xianyuan Zeng",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "AGri: Adaptive Thumbnails For Grid-based Visualizations",
+    "authors": "Steffen Frey",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "A Decluttering Lens for Scatterplots",
+    "authors": "Vladimir Molchanov, Hennes Rave, Lars Linsen",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "SiGrid: Gridifying Scatterplots with Sector-Based Regularization and Hagrid",
+    "authors": "Rene Cutura, Hennes Rave, Quynh Quang Ngo, Vladimir Molchanov, Lars Linsen, Daniel Weiskopf, Michael Sedlmair",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Anchoring and Alignment: Data Factors in Part-to-Whole Visualization",
+    "authors": "Connor Bailey, Michael Gleicher",
+    "session": "Charts, Diagrams & Plots [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Challenges & Opportunities with LLM-Assisted Visualization Retargeting",
+    "authors": "Luke S. Snyder, Chenglong Wang, Steven M. Drucker",
+    "session": "Viz for AI & AI for Viz (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "BNNVis: Towards Visual Analytics for Bayesian Neural Networks",
+    "authors": "Gabriel Appleby, Malik Hassanaly, Jen Rogers, Juliane Mueller, Kristi Potter",
+    "session": "Viz for AI & AI for Viz (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "ReVise: A Human-AI Interface for Incremental Algorithmic Recourse",
+    "authors": "Kaustav Bhattacharjee, Jun Yuan, Aritra Dasgupta",
+    "session": "Viz for AI & AI for Viz (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Enhancing XAI Interpretation through a Reverse Mapping from Insights to Visualizations",
+    "authors": "Aniket Nuthalapati, Nicholas Hinds, Brian Y Lim, Qianwen Wang",
+    "session": "Viz for AI & AI for Viz (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "XplainAct: Visualization for Personalized Intervention Insights",
+    "authors": "Yanming Zhang, Krishnakumar Hegde, Klaus Mueller",
+    "session": "Viz for AI & AI for Viz (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Understanding Why ChatGPT Outperforms Humans in Visualization Design Advice",
+    "authors": "Yongsu Ahn, Nam Wook Kim",
+    "session": "Viz for AI & AI for Viz (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Qualitative Study for LLM-assisted Design Study Process: Strategies, Challenges, and Roles",
+    "authors": "Shaolun Ruan, Rui Sheng, Xiaolin Wen, Jiachen Wang, Tianyi Zhang, Yong WANG, Tim Dwyer, Jiannan Li",
+    "session": "The VIS in GenAI [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "HypoChainer: A Collaborative System Combining LLMs and Knowledge Graphs for Hypothesis-Driven Scientific Discovery",
+    "authors": "Shaohan Shi, Haoran Jiang, Yunjie Yao, Chang Jiang, Quan Li",
+    "session": "The VIS in GenAI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Write, Rank, or Rate: Comparing Methods for Studying Visualization Affordances",
+    "authors": "Chase Stokes, Kylie Lin, Cindy Xiong Bearfield",
+    "session": "The VIS in GenAI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "âIt looks sexy but itâs wrong.ââ Tensions in creativity and accuracy using genAI for biomedical visualization",
+    "authors": "Roxanne Ziman, Shehryar Saharan, GaÃ«l McGill, Laura Garrison",
+    "session": "The VIS in GenAI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Sel3DCraft: Interactive Visual Prompts for User-Friendly Text-to-3D Generation",
+    "authors": "Nan Xiang, Tianyi Liang, Haiwen Huang, Shiqi Jiang, Hao Huang, Yifei Huang, Liangyu Chen, Changbo Wang, Chenhui Li",
+    "session": "The VIS in GenAI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Can LLMs Bridge Domain and Visualization? A Case Study on High-Dimension Data Visualization in Single-Cell Transcriptomics",
+    "authors": "Qianwen Wang, Xinyi Liu, Nils Gehlenborg",
+    "session": "The VIS in GenAI [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "GhostUMAP2: Measuring and Analyzing (r,d)-Stability of UMAP",
+    "authors": "Myeongwon Jung, Takanori Fujiwara, Jaemin Jo",
+    "session": "Embeddings & Metrics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Uncertainty-Aware PCA Revisited",
+    "authors": "Lukas Friesecke, Christian Braune, Christian Roessl, Holger Theisel",
+    "session": "Embeddings & Metrics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Quantifying Visualization Complexity Using Image-Quality Metrics",
+    "authors": "Mengdi Chu, Zefeng Qiu, Meng Ling, Shuning Jiang, Robert Laramee, Michael Sedlmair, Jian Chen",
+    "session": "Embeddings & Metrics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Interactive Composition Operators: An Alternative Approach for Selecting Linear Embedding Parameters",
+    "authors": "Dirk Lehmann, Kai Blum, Manuel Rubio-SÃ¡nchez, Konrad Simon",
+    "session": "Embeddings & Metrics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "HUMAP: Hierarchical Uniform Manifold Approximation and Projection",
+    "authors": "Wilson E. MarcÃ­lio-Jr, Danilo M. Eler, Fernando V. Paulovich, Rafael Messias",
+    "session": "Embeddings & Metrics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "ReorderBench: A Benchmark for Matrix Reordering",
+    "authors": "Jiangning Zhu, Zheng Wang, Zhiyang Shen, Lai Wei, Fengyuan Tian, Mengchen Liu, Shixia Liu",
+    "session": "Embeddings & Metrics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "F-Hash: Feature-Based Hash Design for Time-Varying Volume Visualization via Multi-Resolution Tesseract Encoding",
+    "authors": "Jianxin Sun, David Lenz, Hongfeng Yu, Tom Peterka",
+    "session": "Volume [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VolSegGS: Segmentation and Tracking in Dynamic Volumetric Scenes via Deformable 3D Gaussians",
+    "authors": "Siyuan Yao, Chaoli Wang",
+    "session": "Volume [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "DCINR: A Divide-and-Conquer Implicit Neural Representation for Compressing Time-Varying Volumetric Data in Hours",
+    "authors": "Jun Han, Fan Yang",
+    "session": "Volume [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "RmdnCache: Dual-Space Prefetching Neural Network for Large-Scale Volume Visualization",
+    "authors": "Jianxin Sun, Xinyan Xie, Hongfeng Yu",
+    "session": "Volume [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Two-Level Transfer Functions Using t-SNE for Data Segmentation in Direct Volume Rendering",
+    "authors": "Sangbong Yoo, Seokyeon Kim, Yun Jang",
+    "session": "Volume [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visualization of Large Non-Trivially Partitioned Unstructured Data with Native Distribution on High-Performance Computing Systems",
+    "authors": "Alper Sahistan, Serkan Demirci, Ingo Wald, Stefan Zellmann, JoÃ£o Barbosa, Nate Morrical, UÄur GÃ¼dÃ¼kbay",
+    "session": "Volume [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Mixture of Cluster-guided Experts for Retrieval-Augmented Label Placement",
+    "authors": "Pingshun Zhang, Enyu Che, Yinan Chen, Bingyao Huang, Haibin Ling, Jingwei Qu",
+    "session": "Ordering and Layout [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "SynAnno: Interactive Guided Proofreading of Synaptic Annotations",
+    "authors": "Leander Lauenburg, Jakob Troidl, Adam Gohain, Zudi Lin, Hanspeter Pfister, Donglai Wei",
+    "session": "Ordering and Layout [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "DKMap: Interactive Exploration of Vision-Language Alignment in Multimodal Embeddings via Dynamic Kernel Enhanced Projection",
+    "authors": "Yilin Ye, Chenxi Ruan, Yu Zhang, Zikun Deng, Wei Zeng",
+    "session": "Ordering and Layout [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Fast and Readable Layered Network Visualizations Using Large Neighborhood Search",
+    "authors": "Connor Wilson, Tarik Crnovrsanin, Eduardo Puerta, Cody Dunne",
+    "session": "Ordering and Layout [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Versatile Ordering Network: An Attention-based Neural Network for Ordering Across Scales and Quality Metrics",
+    "authors": "Zehua Yu, Weihan Zhang, Sihan Pan, Jun Tao",
+    "session": "Ordering and Layout [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "ZigzagNetVis: Suggesting temporal resolutions for graph visualization using zigzag persistence",
+    "authors": "Raphael Tinarrage, Jean R. Ponciano, Claudio D. G. Linhares, Agma J. M. Traina, Jorge Poco",
+    "session": "Ordering and Layout [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Donât Stop Me Now: Visualizing Disruptions in Railroad Networks",
+    "authors": "Sandhya Rajendran, Alessio Arleo, Tatiana von Landesberger, Silvia Miksch, Max Sondag, Michaela Tuscher, Velitchko Andreev Filipov",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Posterity: Balancing historical context and visual dynamism while visualizing a collection of American labor posters",
+    "authors": "Linh Pham, Daniel Rodriguez-Rodriguez, Jingfei Huang, Hui-Ying Suk",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Chronotome: Real-Time Topic Modeling for Streaming Embedding Spaces",
+    "authors": "Matte Lim, Catherine Yeh, Martin Wattenberg, Fernanda Viegas, Panagiotis Michalatos",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "short"
+  },
+  {
+    "title": "Data-Driven Compute Overlays for Interactive Geographic Simulation and Visualization",
+    "authors": "Patrick Komon, Gerald Kimmersdorfer, Adam Celarek, Manuela Waldner",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Embedding Atlas: Low-Friction, Interactive Embedding Visualization",
+    "authors": "Donghao Ren, Fred Hohman, Halden Lin, Dominik Moritz",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "CFTree: Exploring Paths Through Counterfactuals",
+    "authors": "Fang Cao, Eli T Brown",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Visualizing Climate Model Outputs with CliMAScope",
+    "authors": "Linh Pham, Kevin Hu, Nathan Thomas White, Minyoung Joo, Alexandre Renchon, Tapio Schneider, Krys Blackwood, Santiago V Lombeyda, Hillary Mushkin, Scott Davidoff",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "MC-INR: Efficient Encoding of Multivariate Scientific Simulation Data using Meta-Learning and Clustered Implicit Neural Representations",
+    "authors": "Hyunsoo Son, Jeonghyun Noh, Suemin Jeon, Chaoli Wang, Won-Ki Jeong",
+    "session": "Explorations in Abstract and Physical Spaces [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "ProactiveVA: Proactive Visual Analytics with LLM-based UI Agent",
+    "authors": "Yuheng Zhao, Xueli Shu, Liwen Fan, Lin Gao, Yu Zhang, Siming Chen",
+    "session": "Agentic Visualization and Intelligent Systems [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "FinFlier: Automating Graphical Overlays for Financial Visualizations With Knowledge-Grounding Large Language Model",
+    "authors": "Jianing Hao, Manling Yang, Qing Shi, Yuzhe Jiang, Guang Zhang, Wei Zeng",
+    "session": "Agentic Visualization and Intelligent Systems [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "HINTs: Sensemaking on large collections of documents with Hypergraph visualization and INTelligent agents",
+    "authors": "Sam Yu-Te Lee, Kwan-Liu Ma",
+    "session": "Agentic Visualization and Intelligent Systems [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "LightVA: Lightweight Visual Analytics with LLM Agent-Based Task Planning and Execution",
+    "authors": "Yuheng Zhao, Junjie Wang, Linbin Xiang, Xiaowen Zhang, Zifei Guo, Cagatay Turkay, Yu Zhang, Siming Chen",
+    "session": "Agentic Visualization and Intelligent Systems [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visualizationary: Automating Design Feedback for Visualization Designers Using Large Language Models",
+    "authors": "Sungbok Shin, Sanghyun Hong, Niklas Elmqvist",
+    "session": "Agentic Visualization and Intelligent Systems [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VOICE: Visual Oracle for Interaction, Conversation, and Explanation",
+    "authors": "Donggang Jia, Alexandra Irger, Lonni BesanÃ§on, OndÅej Strnad, Deng Luo, Johanna BjÃ¶rklund, Alexandre Kouyoumdjian, Anders Ynnerman, Ivan Viola",
+    "session": "Agentic Visualization and Intelligent Systems [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Dataset-Adaptive Dimensionality Reduction",
+    "authors": "Hyeon Jeon, Jeongin Park, Soohyun Lee, Dae Hyun Kim, Sungbok Shin, Jinwook Seo",
+    "session": "Dimensionality Reduction and Parameter Space Analysis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "ClimateSOM: A Visual Analysis Workflow for Climate Ensemble Datasets",
+    "authors": "Yuya Kawakami, Daniel Cayan, Dongyu Liu, Kwan-Liu Ma",
+    "session": "Dimensionality Reduction and Parameter Space Analysis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "SEAL: Spatially-resolved Embedding Analysis with Linked Imaging Data",
+    "authors": "Simon Warchol, Grace Guo, Johannes Knittel, Dan Freeman, Usha Bhalla, Jeremy Muhlich, Peter Sorger, Hanspeter Pfister",
+    "session": "Dimensionality Reduction and Parameter Space Analysis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Critical Analysis of the Usage of Dimensionality Reduction in Four Domains",
+    "authors": "Dylan Cashman, Mark Keller, Hyeon Jeon, Bum Chul Kwon, Qianwen Wang",
+    "session": "Dimensionality Reduction and Parameter Space Analysis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Interactive Visual Analysis of Spatial Sensitivities",
+    "authors": "Marina Evers, Simon Leistikow, Hennes Rave, Lars Linsen",
+    "session": "Dimensionality Reduction and Parameter Space Analysis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "RSVP for VPSA: A Meta Design Study on Rapid Suggestive Visualization Prototyping for Visual Parameter Space Analysis",
+    "authors": "Manfred Klaffenboeck, Michael Gleicher, Johannes Sorger, Michael Wimmer, Torsten MÃ¶ller",
+    "session": "Dimensionality Reduction and Parameter Space Analysis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Locally Adapted Reference Frame Fields using Moving Least Squares",
+    "authors": "Julio Rey Ramirez, Peter Rautek, Tobias GÃ¼nther, Markus Hadwiger",
+    "session": "Flow and Topology [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "CD-TVD:Contrastive Diffusion for 3D Super-Resolution with Scarce High-Resolution Time-Varying Data",
+    "authors": "Chongke Bi, Xin Gao, Jiakang Deng, Guan Li, Jun Han",
+    "session": "Flow and Topology [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "Exploring 3D Unsteady Flow using 6D Observer Space Interactions",
+    "authors": "Xingdi Zhang, Amani Ageeli, Thomas TheuÃl, Markus Hadwiger, Peter Rautek",
+    "session": "Flow and Topology [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "TFZ: Topology-Preserving Compression of 2D Symmetric and Asymmetric Second-Order Tensor Fields",
+    "authors": "Nathaniel Gorski, Xin Liang, Hanqi Guo, Bei Wang",
+    "session": "Flow and Topology [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "FlowHON: Representing Flow Fields Using Higher-Order Networks",
+    "authors": "Nan Chen, Zhihong Li, Jun Tao",
+    "session": "Flow and Topology [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Trajectory Vorticity - Computation and Visualization of Rotational Trajectory Behavior in an Objective Way",
+    "authors": "Anke Friederici, Holger Theisel, Tobias GÃ¼nther",
+    "session": "Flow and Topology [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Data Augmentation for Visualization Design Knowledge Base",
+    "authors": "Hyeok Kim, Jeffrey Heer",
+    "session": "Authoring and Design [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "GoFish: A Grammar of More Graphics!",
+    "authors": "Josh Pollock, Arvind Satyanarayan",
+    "session": "Authoring and Design [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VisAnatomy: An SVG Chart Corpus with Fine-Grained Semantic Labels",
+    "authors": "Chen Chen, Hannah Bako, Peihong Yu, John Hooker, Jeffrey Joyal, Simon Wang, Samuel Kim, Jessica Wu, Aoxue Ding, Lara Sandeep, Alex Chen, Chayanika Sinha, Zhicheng Liu",
+    "session": "Authoring and Design [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Collaborating Across Domains and Roles: An Interview Study of Visualization Design Practices",
+    "authors": "Yiwen Xing, Maria Teresa Ortoleva, Rita Borgo, Alfie Abdul-Rahman",
+    "session": "Authoring and Design [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Multimodal Framework for Understanding Collaborative Design Processes",
+    "authors": "Maurice Koch, Nelusa Pathmanathan, Daniel Weiskopf, Kuno Kurzhals",
+    "session": "Authoring and Design [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Constraint-Based Breakpoints for Responsive Visualization Design and Development",
+    "authors": "Sarah SchÃ¶ttler, Jason Dykes, Jo Wood, Uta Hinrichs, Benjamin Bach",
+    "session": "Authoring and Design [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Envisage: Towards Expressive Visual Graph Querying",
+    "authors": "Xiaolin Wen, Qishuang Fu, Shuangyue Han, Yichen Guo, Joseph Liu, Yong WANG",
+    "session": "Graphs and Networks [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Motif Simplification for BioFabric Network Visualizations: Improving Pattern Recognition and Interpretation",
+    "authors": "Johannes Fuchs, Cody Dunne, Maria-Viktoria Heinle, Daniel Keim, Sara Di Bartolomeo",
+    "session": "Graphs and Networks [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Bridging Network Science and Vision Science: Mapping Perceptual Mechanisms to Network Visualization Tasks",
+    "authors": "S. Sandra Bae, Kyle Cave, Carsten GÃ¶rg, Paul Rosen, Danielle Albers Szafir, Cindy Xiong Bearfield",
+    "session": "Graphs and Networks [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Image-Driven Style Extraction From Graph Visualizations for Visual Style Transfer",
+    "authors": "Sicheng Song, Yipeng Zhang, Yanna Lin, Huamin Qu, Changbo Wang, Chenhui Li",
+    "session": "Graphs and Networks [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "The Census-Stub Graph Invariant Descriptor",
+    "authors": "Matt I.B. Oddo, Stephen Kobourov, Tamara Munzner",
+    "session": "Graphs and Networks [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visual Analytics of Multivariate Networks with Representation Learning and Composite Variable Construction",
+    "authors": "Hsiao-Ying Lu, Takanori Fujiwara, Ming-Yi Chang, Yang-chih Fu, Anders Ynnerman, Kwan-Liu Ma",
+    "session": "Graphs and Networks [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VisMoDAl: Visual Analytics for Evaluating and Improving Corruption Robustness of Vision-Language Models",
+    "authors": "Huanchen Wang, Wencheng Zhang, Zhiqiang Wang, Zhicong Lu, Yuxin Ma",
+    "session": "Explanation, Exploration, and Model Configuration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Cluster-Based Random Forest Visualization and Interpretation",
+    "authors": "Max Sondag, Christofer Meinecke, Dennis Collaris, Tatiana von Landesberger, Stef van den Elzen",
+    "session": "Explanation, Exploration, and Model Configuration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Your Model Is Unfair, Are You Even Aware? Inverse Relationship Between Comprehension and Trust in Explainability Visualizations of Biased ML Models",
+    "authors": "Zhanna Kaufman, Madeline Endres, Cindy Xiong Bearfield, Yuriy Brun",
+    "session": "Explanation, Exploration, and Model Configuration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "EncQA: Benchmarking Vision-Language Models on Visual Encodings for Charts",
+    "authors": "Kushin Mukherjee, Donghao Ren, Dominik Moritz, Yannick Assogba",
+    "session": "Explanation, Exploration, and Model Configuration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "AttributionScanner: A Visual Analytics System for Model Validation with Metadata-Free Slice Finding",
+    "authors": "Xiwei Xuan, Jorge Piazentin Ono, Liang Gou, Kwan-Liu Ma, Liu Ren",
+    "session": "Explanation, Exploration, and Model Configuration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visagreement: Visualizing and Exploring Explanations (Dis)Agreement",
+    "authors": "Priscylla Silva, VitÃ³ria Guardieiro, Brian Barr, Claudio Silva, Luis Gustavo Nonato",
+    "session": "Explanation, Exploration, and Model Configuration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "From Vision to Touch: Bridging Visual and Tactile Principles for Accessible Data Representation",
+    "authors": "Kim Marriott, Matthew Butler, Leona Holloway, William Jolley, Bongshin Lee, Bruce Maguire, Danielle Szafir",
+    "session": "The Color and the Shape [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "What is the Color of Serendipity? Investigating the Use of Language Models for Semantically Resonant Color Generation",
+    "authors": "Shahreen Salim, Tanzir Pial, Klaus Mueller",
+    "session": "The Color and the Shape [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Set Size Matters: Capacity-Limited Perception of Grouped Spatial-Frequency Glyphs",
+    "authors": "Yiran Li, Shan Shao, Peter Baudains, Andrew Meso, Nick Holliman, Alfie Abdul-Rahman, Rita Borgo",
+    "session": "The Color and the Shape [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Affective color scales for colormap data visualizations",
+    "authors": "Halle Braun, Kushin Mukherjee, Seth Gorelik, Karen Schloss",
+    "session": "The Color and the Shape [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "The Hue-Man Factor: An Empirical Evaluation of Visualization Perception and Accessibility Across Color Vision Profiles",
+    "authors": "Zhuojun Jiang, Anjana Arunkumar, Chris Bryan",
+    "session": "The Color and the Shape [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "PiCCL: Data-Driven Mark Composition of Bespoke Pictorial Chart",
+    "authors": "Haoyan Shi, Yunhai Wang, Junhao Chen, Chenglong Wang, Bongshin Lee",
+    "session": "The Color and the Shape [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "An Evaluation of Temporal and Categorical Uncertainty on Timelines: A Case Study in Human Activity Recall Visualizations",
+    "authors": "Veronika Potter, Ha Le, Uzma Haque Syeda, Stephen Intille, Michelle A. Borkin",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "ViStruct: Simulating Expert-Like Reasoning Through Task Decomposition and Visual Attention Cues",
+    "authors": "Oliver Huang, Carolina Nobre",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "How Do Observable Users Decompose D3 Code? A Qualitative Study",
+    "authors": "Melissa Lin, Heer Patel, Medina Lamkin, Hannah K. Bako, Leilani Battle",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Publish-Time Optimizations for Web-Based Visualizations",
+    "authors": "Ron Pechuk, Jeffrey Heer",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "short"
+  },
+  {
+    "title": "Capturing Visualization Design Rationale",
+    "authors": "Maeve Hutchinson, Radu Jianu, Aidan Slingsby, Jo Wood, Pranava Madhyastha",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "AnnoGram: An Annotative Grammar of Graphics Extension",
+    "authors": "Md Dilshadur Rahman, Md Rahat-uz- Zaman, Andrew M McNutt, Paul Rosen",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "AnnoLens: Exploration and Annotation through Lens-Based Guidance",
+    "authors": "Franziska Becker, Steffen Koch, Tanja Blascheck",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Safire: Similarity Framework for Visualization Retrieval",
+    "authors": "Huyen N. Nguyen, Nils Gehlenborg",
+    "session": "Workflows & Infrastructure [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Visualizing Opinion Space in Voting Advice Applications: A User Study",
+    "authors": "Damion E. Verboom, Tamara Mchedlidze, BaÅak Oral, Evanthia Dimara, Daniela Peres Rebelo, Naomi Kamoen, Cindy Xiong Bearfield",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Data Humanism Decoded: A Characterization of its Principles to Bridge Data Visualization Researchers and Practitioners",
+    "authors": "Ibrahim Al-Hazwani, Ke Er Amy Zhang, Laura Garrison, JÃ¼rgen Bernard",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Designing Visualization Widgets for Tangible Data Exploration: A Systematic Review",
+    "authors": "Haonan Yao, Lingyun Yu, Lijie Yao",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Towards Understanding Decision Problems as a Goal of Visualization Design",
+    "authors": "Lena Cibulski, Stefan Bruckner",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "short"
+  },
+  {
+    "title": "Toward a Design Space for Embedded Urban Data Visualizations",
+    "authors": "Till Nagel, Christoph Huber, Mona Eder",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "FlexPhys: A Workshop Cookbook for Operationalizing Data Physicalization Research Questions",
+    "authors": "Bahare Bakhtiari, AurÃ©lien Tabard, Sowmya Somanath, Charles Perin",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Judgment as Coordination: A Joint Systems View of Visualization Design Practice",
+    "authors": "Paul C. Parsons, Arran Ridley",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "A Typology of Data Concepts and Contexts in Clinician-Patient Communication",
+    "authors": "Sarah Dunn",
+    "session": "Visualization in-the-wild [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Visual Integrity in the Age of AI: An Evaluation of DLSS and DLAA in Geospatial Visualization",
+    "authors": "Kindrat Beregovyi, Thomas Butkiewicz",
+    "session": "Multi-modal and Spatial (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Vector Field Synthesis with Sparse Streamlines Using Diffusion Model",
+    "authors": "Nguyen K Phan, Ricardo Andres Morales Vargas, Sebastian Espriella, Guoning Chen",
+    "session": "Multi-modal and Spatial (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Vizualink: Evaluating Usability and Loyalty Impacts of Text-Graph Integration in Data-Driven Articles",
+    "authors": "Abdessalam Ouaazki, Adrian Holzer",
+    "session": "Multi-modal and Spatial (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Drawing in the Flow: A Data-Aware Mixed-Reality Sketching Interface for Illustrative 3D Flow Visualization",
+    "authors": "Walter Sands, Sean J Dorr, Kiet Tran, Daniel F. Keefe",
+    "session": "Multi-modal and Spatial (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "ChartMark: A Structured Grammar for Chart Annotation",
+    "authors": "Yiyu Chen, Yifan Wu, Shuyu Shen, Yupeng Xie, Leixian Shen, Hui Xiong, Yuyu Luo",
+    "session": "Multi-modal and Spatial (Virtual) [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Stitching Meaning: Practices of Data Textile Creators",
+    "authors": "Sydney Purdue, Eduardo Puerta, Enrico Bertini, Melanie Tory",
+    "session": "From Data to Meaning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Story Ribbons: Reimagining Storyline Visualizations with Large Language Models",
+    "authors": "Catherine Yeh, Tara Menon, Robin Singh Arya, Helen He, Moira Weigel, Fernanda Viegas, Martin Wattenberg",
+    "session": "From Data to Meaning [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "F^2Stories: A Modular Framework for Multi-Objective Optimization of Storylines with a Focus on Fairness",
+    "authors": "Tommaso Piselli, Giuseppe Liotta, Fabrizio Montecchiani, Martin NÃ¶llenburg, Sara Di Bartolomeo",
+    "session": "From Data to Meaning [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "Shifting Expectations for Encoding Rules Mitigates Misinterpretation of Connected Scatterplots",
+    "authors": "Wen Xu, Lace Padilla",
+    "session": "From Data to Meaning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "An Analysis of Text Functions in Information Visualization",
+    "authors": "Chase Stokes, Anjana Arunkumar, Marti Hearst, Lace Padilla",
+    "session": "From Data to Meaning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "InsightChaser: Enhancing Visual Reasoning of Sports Tactical Visualization with Visual-Text Linking",
+    "authors": "Ziao Liu, Wenshuo Zhao, Xiao Xie, Anqi Cao, Yihong Wu, Hui Zhang, Yingcai Wu",
+    "session": "Games, Sports, and Music [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Beyond the Broadcast: Enhancing VR Tennis Broadcasting through Embedded Visualizations and Camera Techniques",
+    "authors": "Jun-Hsiang Yao, Xinfang Tian, Jielin Feng, Gulshat Amirkhanova, Kai Xu, Siming Chen",
+    "session": "Games, Sports, and Music [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TactiVis: Towards Better Understanding of Team-based Combat Tactics",
+    "authors": "Hancheng Zhang, Guozheng Li, Min Lu, Jincheng Li, Chi Harold Liu",
+    "session": "Games, Sports, and Music [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Deciphering Explicit and Implicit Features for Reliable, Interpretable, and Actionable User Churn Prediction in Online Video Games",
+    "authors": "Xiyuan Wang, Laixin Xie, He Wang, Xingxing Xing, Wei Wan, Ziming Wu, Xiaojuan Ma, Quan Li",
+    "session": "Games, Sports, and Music [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "MAICO: A Visualization Design Study on AI-Assisted Music Composition",
+    "authors": "Simeon Rau, Frank Heyen, Benedikt Brachtel, Michael Sedlmair",
+    "session": "Games, Sports, and Music [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Animated Visual Encoding and Layer Blending for Identification of Educational Game Strategies",
+    "authors": "Braden Roper, William Thompson, Chris Weaver",
+    "session": "Games, Sports, and Music [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "DataWink: Reusing and Adapting SVG-based Visualization Examples with Large Multimodal Models",
+    "authors": "Liwenhan Xie, Yanna Lin, Can Liu, Huamin Qu, Xinhuan Shu",
+    "session": "Vis & Language [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Automatic Semantic Alignment of Flow Pattern Representations for Exploration with Large Language Models",
+    "authors": "Weihan Zhang, Jun Tao",
+    "session": "Vis & Language [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Understanding Large Language Model Behaviors through Interactive Counterfactual Generation and Analysis",
+    "authors": "Furui Cheng, VilÃ©m Zouhar, Robin Chan, Daniel FÃ¼rst, Hendrik Strobelt, Mennatallah El-Assady",
+    "session": "Vis & Language [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "The Impact of Visual Segmentation on Lexical Word Recognition",
+    "authors": "Matthew Termuende, Kevin Larson, Miguel Nacenta",
+    "session": "Vis & Language [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "DeepVIS: Bridging Natural Language and Data Visualization Through Step-wise Reasoning",
+    "authors": "Zhihao Shuai, Boyan LI, siyu yan, Yuyu Luo, Weikai Yang",
+    "session": "Vis & Language [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Design Space and Declarative Grammar for 3D Genomic Data Visualization",
+    "authors": "David KouÅil, Trevor Manz, Sehi LâYi, Nils Gehlenborg",
+    "session": "Volumes & 3D (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "GSCache: Real-Time Radiance Caching for Volume Path Tracing using 3D Gaussian Splatting",
+    "authors": "David Bauer, Qi Wu, Hamid Gadirov, Kwan-Liu Ma",
+    "session": "Volumes & 3D (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VolMoVis: Real-Time Volume Generation and Motion Visualization with Dynamic Tomographic Reconstruction",
+    "authors": "Gaofeng Deng, Arie Kaufman",
+    "session": "Volumes & 3D (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "AortaDiff: Volume-Guided Conditional Diffusion Models for Multi-Branch Aortic Surface Generation",
+    "authors": "Delin An, Pan Du, Jian-Xun Wang, Chaoli Wang",
+    "session": "Volumes & 3D (Virtual) [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visual Analytics for Explainable and Trustworthy Artificial Intelligence",
+    "authors": "Angelos Chatzimparmpas",
+    "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Human-in-the-Loop: Visual Analytics for Building Models Recognizing Behavioral Patterns in Time Series",
+    "authors": "Natalia Andrienko, Gennady Andrienko, Alexander Artikis, Periklis Mantenoglou, Salvatore Rinzivillo",
+    "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "IdMotif: An Interactive Motif Identification in Protein Sequences",
+    "authors": "Ji Hwan Park, Vikash Prasad, Sydney Newsom, Fares Najar, Rakhi Rajan",
+    "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "LossLens: Diagnostics for Machine Learning Through Loss Landscape Visual Analytics",
+    "authors": "Tiankai Xie, Jiaqing Chen, Yaoqing Yang, Caleb Geniesse, Ge Shi, Ajinkya Jeevan Chaudhari, John Kevin Cava, Michael W. Mahoney, Talita Perciano, Gunther H. Weber, Ross Maciejewski",
+    "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Trame: Platform Ubiquitous, Scalable Integration Framework for Visual Analytics",
+    "authors": "SÃ©bastien Jourdain, Patrick OâLeary, Will Schroeder",
+    "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A New Default Colormap for ParaView",
+    "authors": "Francesca Samsel, W. Alan Scott, Kenneth Moreland",
+    "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Conch: Competitive Debate Analysis via Visualizing Clash Points and Hierarchical Strategies",
+    "authors": "Qianhe Chen, Yong WANG, Yixin Yu, Xiyuan Zhu, Xuerou Yu, Ran Wang",
+    "session": "Analysts, Assemble! [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Calli-VA: A Visual Analytics System for Analyzing and Comparing Chinese Calligraphic Styles",
+    "authors": "Jincheng Li, Jinpeng Wu, Shaocong Tan, Lin Du, Yu Zhang, Chaofan Yang, Jiadi Zhang, Rebecca Ruige Xu, Rui Shi, Lu Bai, Xiaoru Yuan",
+    "session": "Analysts, Assemble! [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "OwnershipTracker: A Visual Analytics Approach to Uncovering Historical Book Ownership Patterns",
+    "authors": "Yiwen Xing, Meilai Ji, Cristina Dondi, Alfie Abdul-Rahman",
+    "session": "Analysts, Assemble! [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Interactive Hybrid Rice Breeding with Parametric Dual Projection",
+    "authors": "Changjian Chen, Pengcheng Wang, Fei Lyu, Zhuo Tang, Li Yang, Long Wang, Yong Cai, Feng Yu, Kenli Li",
+    "session": "Analysts, Assemble! [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "ASight: Fine-tuning Auto-Scheduling Optimizations for Model Deployment via Visual Analytics",
+    "authors": "Laixin Xie, Chenyang Zhang, Ruofei Ma, Xingxing Xing, Wei Wan, Quan Li",
+    "session": "Analysts, Assemble! [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "PonziLens+: Visualizing Bytecode Actions for Smart Ponzi Scheme Identification",
+    "authors": "Xiaolin Wen, Tai D. Nguyen, Shaolun Ruan, Qiaomu Shen, Jun Sun, Feida Zhu, Yong Wang",
+    "session": "Analysts, Assemble! [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Mosaic Selections: Managing and Optimizing User Selections for Scalable Data Visualization Systems",
+    "authors": "Jeffrey Heer, Dominik Moritz, Ron Pechuk",
+    "session": "Algorithms and Workflows [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "BondMatcher: H-Bond Stability Analysis in Molecular Systems",
+    "authors": "Thomas Daniel, Malgorzata Olejniczak, Julien Tierny",
+    "session": "Algorithms and Workflows [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "GALE: Leveraging Heterogeneous Systems for Efficient Unstructured Mesh Data Analysis",
+    "authors": "Guoxi Liu, Thomas Randall, Rong Ge, Federico Iuricich",
+    "session": "Algorithms and Workflows [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VizGenie: Toward Self-Refining, Domain-Aware Workflows for Next-Generation Scientific Visualization",
+    "authors": "Ayan Biswas, Terece Turton, Nishath Ranasinghe, Shawn Jones, Bradley Love, William Jones, Aric Hagberg, Han-Wei Shen, Nathan Debardeleben, Earl Lawrence",
+    "session": "Algorithms and Workflows [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "FlowForge: Guiding the Creation of Multi-agent Workflows with Interactive Visualizations as a Thinking Scaffold",
+    "authors": "Pan Hao, Dongyeop Kang, Nicholas Hinds, Qianwen Wang",
+    "session": "Algorithms and Workflows [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Flexible and Probabilistic Topology Tracking with Partial Optimal Transport",
+    "authors": "Mingzhe Li, Xinyuan Yan, Lin Yan, Tom Needham, Bei Wang",
+    "session": "Algorithms and Workflows [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "StressDiffVis: Visual Analytics for Multi-Model Stress Comparison",
+    "authors": "Jiabao Huang, Zikun Deng, Hanlin Song, Xiang Chen, Shaowu Gao, Yi Cai",
+    "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "StreetWeave: A Declarative Grammar for Street-Overlaid Visualization of Multivariate Data",
+    "authors": "Sanjana Srabanti, G. Elisabeta Marai, Fabio Miranda",
+    "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Urbanite: A Dataflow-Based Framework for Human-AI Interactive Alignment in Urban Visual Analytics",
+    "authors": "Gustavo Moreira, Leonardo Ferreira, Maryam Hosseini, Carolina Veiga, Fabio Miranda",
+    "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "CATOM: Causal Topology Map for Spatiotemporal Traffic Analysis with Granger Causality in Urban Areas",
+    "authors": "Chanyoung Jung, Soobin Yim, Giwoong Park, Simon Oh, Yun Jang",
+    "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "SGLDBench: A Benchmark Suite for Stress-Guided Lightweight 3D Designs",
+    "authors": "Junpeng Wang, Dennis Bukenberger, Simon Niedermayr, Christoph Neuhauser, Jun Wu, RÃ¼diger Westermann",
+    "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TraSculptor: Visual Analytics for Enhanced Decision-Making in Road Traffic Planning",
+    "authors": "Zikun Deng, Yuanbang Liu, Mingrui Zhu, Da Xiang, Haiyue Yu, Zicheng Su, Qinglong Lu, Tobias Schreck, Yi Cai",
+    "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Running with Data: a Survey of the Current Research and a Design Exploration of Future Immersive Visualisations",
+    "authors": "Ang Li, Charles Perin, Gianluca Demartini, Stephen Viller, Jarrod Knibbe, Maxime Cordeil",
+    "session": "Immersive & Ubiquitous Analytics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Investigating the Effects of Augmented Reality on Message Credibility When Visualizing Environmental Impacts",
+    "authors": "Aymeric Ferron, Ambre Assor, Pierre Dragicevic, Yvonne Jansen",
+    "session": "Immersive & Ubiquitous Analytics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Embodied Natural Language Interaction (NLI): Speech Input Patterns in Immersive Analytics",
+    "authors": "Hyemi Song, Matthew Johnson, Kirsten Whitley, Eric Krokos, Amitabh Varshney",
+    "session": "Immersive & Ubiquitous Analytics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Augmented Dynamic Data Physicalization: Blending Shape-changing Data Sculptures with Virtual Content for Interactive Visualization",
+    "authors": "Severin Engert, Andreas Peetz, Konstantin Klamka, Pierre Surer, Tobias Isenberg, Raimund Dachselt",
+    "session": "Immersive & Ubiquitous Analytics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Exploring Spatial Hybrid User Interface for Visual Sensemaking",
+    "authors": "Wai Tong, Haobo Li, Meng Xia, Kam Kwai Wong, Ting-Chuen Pong, Huamin Qu, Yalong Yang",
+    "session": "Immersive & Ubiquitous Analytics [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Eye of the Beholder: Towards Measuring Visualization Complexity",
+    "authors": "Johannes Ellemose, Niklas Elmqvist",
+    "session": "Perception [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Beyond Log Scales: Toward Cognitively Informed Bar Charts for Orders of Magnitude Values",
+    "authors": "Katerina Batziakoudi, StÃ©phanie Rey, Jean-Daniel Fekete",
+    "session": "Perception [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Characterizing Visualization Perception with Psychological Phenomena: Uncovering the Role of Subitizing in Data Visualization",
+    "authors": "Arran Zeyu Wang, Ghulam Jilani Quadri, Mengyuan Zhu, Chin Tseng, Danielle Szafir",
+    "session": "Perception [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "Color-Name Aware Optimization to Enhance the Perception of Transparent Overlapped Charts",
+    "authors": "Kecheng Lu, Lihang Zhu, Yunhai Wang, Qiong Zeng, Weitao Song, Khairi Reda",
+    "session": "Perception [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Generalization of CNNs on Relational Reasoning With Bar Charts",
+    "authors": "Zhenxing Cui, Lu Chen, Yunhai Wang, Daniel Haehn, Yong Wang, Hanspeter Pfister",
+    "session": "Perception [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visual Extraction of Interaction Patterns Guided by Hierarchical Clustering and Process Mining",
+    "authors": "Hierarchical Clustering, Process Mining",
+    "session": "Interaction, Provenance, and Collaboration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visualization Badges: Communicating Design and Provenance through Graphical Labels Alongside Visualizations",
+    "authors": "Valentin Edelsbrunner, Jinrui Wang, Alexis Pister, Tomas Vancisin, Sian Phillips, Min Chen, Benjamin Bach",
+    "session": "Interaction, Provenance, and Collaboration [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "Authoring Data-Driven Chart Animations through Direct Manipulation",
+    "authors": "Yuancheng Shen, Yue Zhao, Yunhai Wang, Tong Ge, Haoyan Shi, Bongshin Lee",
+    "session": "Interaction, Provenance, and Collaboration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "DashSpace: A Live Collaborative Platform for Immersive and Ubiquitous Analytics",
+    "authors": "Marcel Borowski, Peter W. S. Butcher, Janus Bager Kristensen, Jonas OxenbÃ¸ll Petersen, Panagiotis D. Ritsos, Clemens N. Klokmose, Niklas Elmqvist",
+    "session": "Interaction, Provenance, and Collaboration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TraVIS: a User Trace Analyzer to Support the User-Centered Design of Visual Analytics Solutions",
+    "authors": "Matteo Filosa, Alexandra Plexousaki, Matteo Di Stadio, Francesco Bovi, Dario Benvenuti, Tiziana Catarci, Marco Angelini",
+    "session": "Interaction, Provenance, and Collaboration [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "MoMo - Combining Neuron Morphology and Connectivity for Interactive Motif Analysis in Connectomes",
+    "authors": "Michael Shewarega, Jakob Troidl, Oliver Alvarado Rodriguez, Mohammad Dindoost, Philipp Harth, Hannah Haberkern, Johannes Stegmaier, David Bader, Hanspeter Pfister",
+    "session": "Analytics & Reasoning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Probing the Visualization Literacy of Vision Language Models: the Good, the Bad, and the Ugly",
+    "authors": "Lianghan Dong, Anamaria Crisan",
+    "session": "Analytics & Reasoning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Hereâs what you need to know about my data: Exploring Expert Knowledgeâs Role in Data Analysis",
+    "authors": "Haihan Lin, Maxim Lisnic, Derya Akbaba, Miriah Meyer, Alexander Lex",
+    "session": "Analytics & Reasoning [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "VA-Blueprint: Uncovering Building Blocks for Visual Analytics System Design",
+    "authors": "Leonardo Ferreira, Gustavo Moreira, Fabio Miranda",
+    "session": "Analytics & Reasoning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "From Requirement to Solution: Unveiling Problem-Driven Design Patterns in Visual Analytics",
+    "authors": "Yuchen Wu, Shenghan Gao, Shizhen Zhang, Xiaofeng Dou, Xingbo Wang, Quan Li",
+    "session": "Analytics & Reasoning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Large Language Models for Transforming Categorical Data to Interpretable Feature Vectors",
+    "authors": "Karim Huesmann, Lars Linsen",
+    "session": "Analytics & Reasoning [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "BDIViz: An Interactive Visualization System for Biomedical Schema Matching with LLM-Powered Validation",
+    "authors": "Eden Wu, Dishita Turakhia, Guande Wu, Christos Koutras, Sarah Keegan, Wenke Liu, Beata Szeitz, David Fenyo, Claudio Silva, Juliana Freire",
+    "session": "Biomedical Visualization [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TrajLens: Visual Analysis for Constructing Cell Developmental Trajectories in Cross-Sample Exploration",
+    "authors": "Qipeng Wang, Shaolun Ruan, Rui Sheng, Yong WANG, Min Zhu, Huamin Qu",
+    "session": "Biomedical Visualization [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TrialCompass: Visual Analytics for Enhancing the Eligibility Criteria Design of Clinical Trials",
+    "authors": "Rui Sheng, Xingbo Wang, Jiachen Wang, Xiaofu Jin, Zhonghua Sheng, Zhenxing Xu, Suraj Rajendran, Huamin Qu, Fei Wang",
+    "session": "Biomedical Visualization [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Understanding Aortic Dissection Hemodynamics: Evaluating Adapted Smoke Surfaces Against Streakline-Based Techniques",
+    "authors": "Aaron Schroeder, Kai Ostendorf, Kathrin Baeumler, Domenico Mastrodicasa, Dominik Fleischmann, Bernhard Preim, Holger Theisel, Gabriel Mistelbauer",
+    "session": "Biomedical Visualization [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "An Intelligent Interactive Visual Analytics System for Exploring Large and Multi-Scale Pathology Images",
+    "authors": "Chaoqing Xu, Ruiqi Yang, Weihan Li, Xinyuan Fu, Liting Fang, Zunlei Feng, Can Wang, Mingli Song, Wei Chen",
+    "session": "Biomedical Visualization [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Validation through Replication of Augmented Reality as a Visualization Technique for Scholarly Publications in Astronomy",
+    "authors": "Mackenzie Michael Creamer, Jonathan E Carifio, Alyssa Goodman, Michelle A. Borkin",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "OceanVive: An Immersive Visualization System for Communicating Complex Oceanic Phenomena",
+    "authors": "Yang Ouyang, Yuchen Wu, Xiyuan Wang, Laixin Xie, Weicong Cheng, Jianping Gan, Quan Li, Xiaojuan Ma",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Coordinated 2D-3D Visualization of Volumetric Medical Data in XR with Multimodal Interactions",
+    "authors": "Qixuan Liu, Shi Qiu, Yinqiao Wang, Xiwen Wu, Kenneth Siu Ho Chok Prof, Chi-Wing Fu, Pheng Ann Heng",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Exploring AR Label Placements in Visually Cluttered Scenarios",
+    "authors": "Ji Hwan Park, Braden Roper, Amirhossein Arezoumand, Tien Tran",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Visualizing Player Movement and Game Events through Space-Time Cubes in Extended Reality",
+    "authors": "Niko S. Nannemann, Shivam Agarwal, Fabian Beck",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Multi-Focus Probes for Context-Preserving Network Exploration and Interaction in Immersive Analytics",
+    "authors": "Eric Zimmermann, Stefan Bruckner",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Walking Through Time: A Hybrid Immersive System for Spatial and Expressive Timeline Authoring",
+    "authors": "Veronica Vu, Yogesh Rai, Haeyong Chung",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "manvr3d: A Platform for Human-in-the-loop Cell Tracking in Virtual Reality",
+    "authors": "Samuel Pantze, Jean-Yves Tinevez, Matthew McGinity, Ulrik GÃ¼nther",
+    "session": "Immersive Visualization and Extended Reality [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Dichoptic Opacity: Managing Occlusion in Stereoscopic Displays via Dichoptic Presentation",
+    "authors": "George Bell, Alma Cantu",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "From Perception to Decision: Assessing the Role of Chart Type Affordances in High-Level Decision Tasks",
+    "authors": "Yixuan Li, Emery D. Berger, Minsuk Kahng, Cindy Xiong Bearfield",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Comparing Pre-attentive Visual Variables in a Target Identification Task for Glanceable Visualizations",
+    "authors": "Fairouz Grioui, Yasmin Amira Amzir, Nina Doerr, Tanja Blascheck",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Visualizing on the Wrist: Impact of Motion, Dial Shape and Visualization Type on Smartwatch",
+    "authors": "Zhouxuan Xia, Fengyuan Liao, Jinyuan Du, Yu Liu",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Evolving CAM16-UCS for Modular Accessible Perceptibility and Simultaneous Contrast Detection Tool for Geovisualization",
+    "authors": "P. William Limpisathian, Susannah C. Cox",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Semantic Priming in Word Clouds",
+    "authors": "Xingyi Zhang, Jake Jasmer, Ethan Masadde, Eric Alexander",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Texture Semantics is Robust to Scaling",
+    "authors": "Zoe Howard, Karen Schloss",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Global Extrema Bias Perception and Recall of Average Data Values in Line Charts",
+    "authors": "Tejas Savalia, Andrew Lovett, Cristina R. Ceja, Rosemary Cowell, Cindy Xiong Bearfield",
+    "session": "Perception & Semantics [Short Papers]",
+    "award": "",
+    "paper_type": "short"
+  },
+  {
+    "title": "Quantifying Visualization Vibes: Measuring Socio-Indexicality at Scale",
+    "authors": "Amy Fox, Michelle Morgenstern, Graham Jones, Arvind Satyanarayan",
+    "session": "Trust No One [Full Papers]",
+    "award": "Honorable Mention",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visualization Vibes: The Socio-Indexical Function of Visualization Design",
+    "authors": "Michelle Morgenstern, Amy Fox, Graham Jones, Arvind Satyanarayan",
+    "session": "Trust No One [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "VisGuard: Securing Visualization Dissemination through Tamper-Resistant Data Retrieval",
+    "authors": "Huayuan Ye, Juntong Chen, Shenzhuo Zhang, Yipeng Zhang, Changbo Wang, Chenhui Li",
+    "session": "Trust No One [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visualizing Trust: How Chart Embellishments Influence Perceptions of Credibility",
+    "authors": "Hayeong Song, John Stasko, Cindy Xiong Bearfield, Aeree Cho",
+    "session": "Trust No One [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Designing for Disclosure in Data Visualizations",
+    "authors": "Krisha Mehta, Gordon Kindlmann, Alex Kale",
+    "session": "Trust No One [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "TrustME: A Context-Aware Explainability Model to Promote User Trust in Guidance",
+    "authors": "Maath Musleh, Renata Georgia Raidou, Davide Ceneda",
+    "session": "Trust No One [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "SceneLoom: Communicating Data with Scene Context",
+    "authors": "Lin Gao, Leixian Shen, Yuheng Zhao, Jiexiang Lan, Huamin Qu, Siming Chen",
+    "session": "Stories and the Journalists Who Tell Them [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Data Speaks, But Who Gives It a Voice? Understanding Persuasive Strategies in Data-Driven News Articles",
+    "authors": "Zikai Li, Chuyi Zheng, Ziang Li, Yang Shi",
+    "session": "Stories and the Journalists Who Tell Them [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Deconstructing Implicit Beliefs in Visual Data Journalism: Unstable Meanings Behind Data as Truth & Design for Insight",
+    "authors": "Ke Er Zhang, Jodie Jenkinson, Laura Garrison",
+    "session": "Stories and the Journalists Who Tell Them [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Correcting Misperceptions at a Glance: Using Data Visualizations to Reduce Political Sectarianism",
+    "authors": "Doug Markant, Subham Sah, Alireza Karduni, Milad Rogha, My Thai, Wenwen Dou",
+    "session": "Stories and the Journalists Who Tell Them [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Immersive Data-Driven Storytelling: Scoping an Emerging Field Through the Lenses of Research, Journalism, and Games",
+    "authors": "JuliÃ¡n MÃ©ndez, Weizhou Luo, Rufat Rzayev, Wolfgang BÃ¼schel, Raimund Dachselt",
+    "session": "Stories and the Journalists Who Tell Them [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Narrative Player: Reviving Data Narratives with Visuals",
+    "authors": "Zekai Shao, Leixian Shen, Haotian Li, Yi Shan, Huamin Qu, Yun Wang, Siming Chen",
+    "session": "Stories and the Journalists Who Tell Them [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Design Space for Multiscale Visualization",
+    "authors": "Mara Solen, Matt Oddo, Tamara Munzner",
+    "session": "Models, Methods, and Typologies [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Critical Design Strategy: a Method for Heuristically Evaluating Visualisation Designs",
+    "authors": "Jonathan Roberts, Hanan Alnjar, Aron Owen, Panagiotis Ritsos",
+    "session": "Models, Methods, and Typologies [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Review and Analysis of Evaluation Practices in VIS Domain Applications",
+    "authors": "Yiwen Xing, Gabriel Dias Cantareira, Rita Borgo, Alfie Abdul Rahman",
+    "session": "Models, Methods, and Typologies [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "A Typology of Decision-Making Tasks for Visualization",
+    "authors": "Camelia D. Brumar, Sam Molnar, Gabriel Appleby, Kristi Potter, Remco Chang",
+    "session": "Models, Methods, and Typologies [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "An Analysis of the Interplay and Mutual Benefits of Grounded Theory and Visualization",
+    "authors": "Alexandra Diehl, Alfie Abdul-Rahman, Benjamin Bach, Mennatallah El-Assady, Matthias Kraus, Robert~S.~Laramee, Daniel A. Keim, Min Chen",
+    "session": "Models, Methods, and Typologies [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Iceberg Sensemaking: A Process Model for Critical Data Analysis",
+    "authors": "Charles Berret, Tamara Munzner",
+    "session": "Models, Methods, and Typologies [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "An Autoethnography on Visualization Literacy: A Wicked Measurement Problem",
+    "authors": "Lily Ge, Anne-Flore Cabouat, Karen Bonilla, Yuan Cui, Yiren Ding, NoÃ«lle Rakotondravony, Mackenzie Creamer, Jasmine Otto, Maryam Hedayati, Bum Chul Kwon, Angela Locoro, Lane Harrison, Petra Isenberg, Michael Correll, Matthew Kay",
+    "session": "Visualization Literacy [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Tell Me Without Telling Me: Two-Way Prediction of Visualization Literacy and Visual Attention",
+    "authors": "Minsuk Chang, Yao Wang, Huichen Wang, Yuanhong Zhou, Andreas Bulling, Cindy Xiong Bearfield",
+    "session": "Visualization Literacy [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Enhancing Data Visualization Literacy: A Comparative Study of Learning Materials in Schools",
+    "authors": "Magdalena Boucher, Magdalena Kejstova, Christina Stoiber, Martin Kandlhofer, Alena Boucher, Simone Kriglstein, Shelley Buchinger, Wolfgang Aigner",
+    "session": "Visualization Literacy [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Charts-of-Thought: Enhancing LLM Visualization Literacy Through Structured Data Extraction",
+    "authors": "Amit Kumar Das, Mohammad Tarun, Klaus Mueller",
+    "session": "Visualization Literacy [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Do LLMs Have Visualization Literacy? An Evaluation on Modified Visualizations to Test Generalization in Data Interpretation",
+    "authors": "Jiayi Hong, Christian Seto, Arlen Fan, Ross Maciejewski",
+    "session": "Visualization Literacy [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Iguanodon: A Code-Breaking Game for Improving Visualization Construction Literacy",
+    "authors": "Patrick Adelberger, Oleg Lesota, Klaus Eckelt, Markus Schedl, Marc Streit",
+    "session": "Visualization Literacy [Full Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Visualization for Trust in Machine Learning Revisited: The State of the Field in 2023",
+    "authors": "Angelos Chatzimparmpas, Kostiantyn Kucher, Andreas Kerren",
+    "session": "Reflections and Looking Forward [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "How FAIR is VIS?",
+    "authors": "Daniel Wiegreffe, Christoph Garth, Guido Reina, Christina Gillmann",
+    "session": "Reflections and Looking Forward [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "PhDs-Portugal has Doctors: A Visualization of Academia Achievements in Portugal From 1970 to 2022",
+    "authors": "Pedro Silva, Pedro Martins, Penousal Machado",
+    "session": "Reflections and Looking Forward [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "Reflections on the Use of Dashboards in the COVID-19 Pandemic",
+    "authors": "Alessio Arleo, Rita Borgo, JÃ¶rn Kohlhammer, Roy A. Ruddle, H. Scharlach, Xiaoru Yuan",
+    "session": "Reflections and Looking Forward [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "2023 IEEE Scientific Visualization Contest Winner: VisAnywhere: Developing Multiplatform Scientific Visualization Applications",
+    "authors": "Thomas Marrinan, Victor A. Mateevitsi, Madeleine Moeller, Alina Kanayinkal, Michael E. Papka",
+    "session": "Reflections and Looking Forward [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  },
+  {
+    "title": "AI-in-The-Loop: The Future of Biomedical Visual Analytics Applications in the Era of AI",
+    "authors": "Katja BÃ¼hler, Thomas HÃ¶llt, Thomas Schultz, Pere-Pau VÃ¡zquez",
+    "session": "Reflections and Looking Forward [CG&A Papers]",
+    "award": "",
+    "paper_type": "full"
+  }
+]
