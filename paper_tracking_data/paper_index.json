@@ -428,12 +428,14 @@
     "session": "Maps & Spatial Vis [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/fdec949cd54632593865fcf0ee379d73dd442d88"
+    ],
+    "abstract": "User interfaces for inspecting spatio-temporal events often allow their users to filter the events by specifying a time window with a time slider. We consider the case that filtered events are visualized on a map using textual or iconic labels. However, to ensure a clear visualization, not all filtered events are annotated with a label. We present algorithms for setting up a data structure that encodes for every possible time window the set of displayed labels. Our algorithms ensure that the displayed labels never overlap and guarantee the stability of the labeling during certain basic interactions with the time slider. Assuming that the labels have different priorities (weights), we aim to maximize the weight of the displayed labels integrated over all possible time windows. As basic interactions, we consider moving the entire time window, symmetrically scaling it, and dragging one of its endpoints. We consider two stability requirements: (1) during a basic interaction, a label should",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "Volume-Based Space-Time Cube for Large-Scale Continuous Spatial Time Series": {
     "title": "Volume-Based Space-Time Cube for Large-Scale Continuous Spatial Time Series",
@@ -2845,12 +2847,14 @@
     "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/b33dc4165d47f7c031c1506008f37dd0e41e5f31"
+    ],
+    "abstract": "Trame is an open-source, Python-based, scalable integration framework for visual analytics. It is the culmination of decades of work—by a large and active community—beginning with the creation of VTK, the growth of ParaView as a premier high-performance, client–server computing system, and more recently the creation of web tools, such as VTK.js and VTK.wasm. As an integration environment, trame relies on open-source standards and tools that can be easily combined into effective computing solutions. We have long recognized that impactful analytics tools must be ubiquitous—meaning they run on all major computing platforms—and integrate/interoperate easily with external packages, such as data systems and processing tools, application UI frameworks, and 2-D/3-D graphical libraries. In this article, we present the architecture and use of trame for applications ranging from simple dashboards to complex workflow-based applications. We also describe examples that readily incorporate external t",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "A New Default Colormap for ParaView": {
     "title": "A New Default Colormap for ParaView",
@@ -2858,12 +2862,14 @@
     "session": "Visual Analytics Methods, Tools, and Infrastructure [CG&A Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/d3d8d6725b785d67818f5dc1d75649d383d942b4"
+    ],
+    "abstract": "ParaView is one of the most prominent software tools for scientific visualization used by scientists around the world. Color is a primary conduit to visually map data to its representation and, thus, enable investigation and interpretation of the data. Colormap selection has a significant impact on the data revealed; its design and selection is a critical aspect of scientific data visualization. A common choice for a user is the program’s default colormap, so careful consideration of this default is consequential. Although the current default colormap in ParaView, a succession of hues from cool blue to warm red, has served the community well, research shows that more nuanced colormap configurations increase discriminability while maintaining other critical metrics. These findings inspire us to revisit and update the default colors in ParaView. Here we present a new ParaView default colormap, the criteria and methods of development, and example visualizations and analytic metrics.",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "Conch: Competitive Debate Analysis via Visualizing Clash Points and Hierarchical Strategies": {
     "title": "Conch: Competitive Debate Analysis via Visualizing Clash Points and Hierarchical Strategies",
@@ -2927,12 +2933,14 @@
     "session": "Analysts, Assemble! [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/08cefb5aab6119d3e78ffa4a296de1f3e0d495b7"
+    ],
+    "abstract": "Upon completing the design and training phases, deploying a deep learning model to specific hardware becomes necessary prior to its implementation in practical applications. To enhance the performance of the model, the developers must optimize it to decrease inference latency. Auto-scheduling, an automated approach that generates optimization schemes, offers a feasible option for large-scale auto-deployment. Nevertheless, the low-level code generated by auto-scheduling closely resembles hardware coding and may present challenges for human comprehension, thereby hindering future manual optimization efforts. In this study, we introduce ASight, a visual analytics system to assist engineers in identifying performance bottlenecks, comprehending the auto-generated low-level code, and obtaining insights from auto-scheduling optimizations. We develop a subgraph matching algorithm capable of identifying graph isomorphism among Intermediate Representations to track performance bottlenecks from l",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "PonziLens+: Visualizing Bytecode Actions for Smart Ponzi Scheme Identification": {
     "title": "PonziLens+: Visualizing Bytecode Actions for Smart Ponzi Scheme Identification",
@@ -3088,12 +3096,14 @@
     "session": "Transportation, Buildings, and Urban Vis [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/f295d63e8921d216ceb18b246e302725b4da7243"
+    ],
+    "abstract": "The transportation network is an important element in an urban system that supports daily activities, enabling people to travel from one place to another. One of the key challenges is the network complexity, which is composed of many node pairs distributed over the area. This spatial characteristic results in the high dimensional network problem in understanding the ‘cause’ of problems such as traffic congestion. Recent studies have proposed visual analytics systems aimed at understanding these underlying causes. Despite these efforts, the analysis of such causes is limited to identified patterns. However, given the intricate distribution of roads and their mutual influence, new patterns continuously emerge across all roads within urban transportation. At this stage, a well-defined visual analytics system can be a good solution for transportation practitioners. In this paper, we propose a system, CATOM (Causal Topology Map), for the cause-effect analysis of traffic patterns based on Gr",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "SGLDBench: A Benchmark Suite for Stress-Guided Lightweight 3D Designs": {
     "title": "SGLDBench: A Benchmark Suite for Stress-Guided Lightweight 3D Designs",
@@ -3213,12 +3223,14 @@
     "session": "Perception [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
+    "urls": [
+      "https://www.semanticscholar.org/paper/ad62b78113ee8b2705eca7ed9150b58624abbc2c"
+    ],
     "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "Characterizing Visualization Perception with Psychological Phenomena: Uncovering the Role of Subitizing in Data Visualization": {
     "title": "Characterizing Visualization Perception with Psychological Phenomena: Uncovering the Role of Subitizing in Data Visualization",
@@ -3297,12 +3309,14 @@
     "session": "Interaction, Provenance, and Collaboration [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/4f5739085d31aa51568dd11a30364c64893615b3"
+    ],
+    "abstract": "We present an authoring tool, called CAST+ (Canis Studio Plus), that enables the interactive creation of chart animations through the direct manipulation of keyframes. It introduces the visual specification of chart animations consisting of keyframes that can be played sequentially or simultaneously, and animation parameters (e.g., duration, delay). Building on Canis (Ge et al. 2020), a declarative chart animation grammar that leverages data-enriched SVG charts, CAST+ supports auto-completion for constructing both keyframes and keyframe sequences. It also enables users to refine the animation specification (e.g., aligning keyframes across tracks to play them together, adjusting delay) with direct manipulation. We report a user study conducted to assess the visual specification and system usability with its initial version. We enhanced the system's expressiveness and usability: CAST+ now supports the animation of multiple types of visual marks in the same keyframe group with new auto-co",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "DashSpace: A Live Collaborative Platform for Immersive and Ubiquitous Analytics": {
     "title": "DashSpace: A Live Collaborative Platform for Immersive and Ubiquitous Analytics",
@@ -3310,12 +3324,14 @@
     "session": "Interaction, Provenance, and Collaboration [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/a77c5c3582e9be4e2e9eb979b852d2aea6f45c21"
+    ],
+    "abstract": "We introduce DashSpace, a live collaborative immersive and ubiquitous analytics (IA/UA) platform designed for handheld and head-mounted Augmented/Extended Reality (AR/XR) implemented using WebXR and open standards. To bridge the gap between existing web-based visualizations and the immersive analytics setting, DashSpace supports visualizing both legacy D3 and Vega-Lite visualizations on 2D planes, and extruding Vega-Lite specifications into 2.5D. It also supports fully 3D visual representations using the Optomancy grammar. To facilitate authoring new visualizations in immersive XR, the platform provides a visual authoring mechanism where the user groups specification snippets to construct visualizations dynamically. The approach is fully persistent and collaborative, allowing multiple participants—whose presence is shown using 3D avatars and webcam feeds—to interact with the shared space synchronously, both co-located and remotely. We present three examples of DashSpace in action: imme",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "TraVIS: a User Trace Analyzer to Support the User-Centered Design of Visual Analytics Solutions": {
     "title": "TraVIS: a User Trace Analyzer to Support the User-Centered Design of Visual Analytics Solutions",
@@ -3323,12 +3339,14 @@
     "session": "Interaction, Provenance, and Collaboration [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/01ee451f37f31f889fd73c1977fd6a346ba22077"
+    ],
+    "abstract": "Visual Analytics (VA) has become a paramount discipline in supporting data analysis in many scientific domains, empowering the human user with automatic capabilities while keeping the lead in the analysis. At the same time, designing an effective VA solution is not a simple task, requiring its adaptation to the problem at hand and the intended user of the system. In this scenario, the User-Centered Design (UCD) methodology provides the framework to incorporate user needs into the design of a VA solution. On the other hand, its implementation mainly relies on qualitative feedback, with the designer missing tools supporting her in quantitatively reporting the user feedback and using it to hypothesize and test the successive changes to the VA solution. To overcome this limitation, we propose TraVIS, a Visual Analytics solution allowing the loading of a web-based VA system, collecting user traces, and analyzing them with respect to the system at hand. In this process, the designer can leve",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "MoMo - Combining Neuron Morphology and Connectivity for Interactive Motif Analysis in Connectomes": {
     "title": "MoMo - Combining Neuron Morphology and Connectivity for Interactive Motif Analysis in Connectomes",
@@ -3336,12 +3354,14 @@
     "session": "Analytics & Reasoning [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
+    "urls": [
+      "https://www.semanticscholar.org/paper/4b21aac8f6fd77f1c5ee38b9bcc1a95abde0ab14"
+    ],
     "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "Probing the Visualization Literacy of Vision Language Models: the Good, the Bad, and the Ugly": {
     "title": "Probing the Visualization Literacy of Vision Language Models: the Good, the Bad, and the Ugly",
@@ -3409,12 +3429,14 @@
     "session": "Analytics & Reasoning [Full Papers]",
     "award": "",
     "paper_type": "full",
-    "first_found_date": null,
+    "first_found_date": "2025-09-22",
     "last_checked_date": "2025-09-22",
-    "urls": [],
-    "abstract": "",
-    "source_type": "",
-    "status": "not_found"
+    "urls": [
+      "https://www.semanticscholar.org/paper/11c4346ab2d38e9a20ceb42cfd090fba2f896fcc"
+    ],
+    "abstract": "When analyzing heterogeneous data comprising numerical and categorical attributes, it is common to treat the different data types separately or transform the categorical attributes to numerical ones. The transformation has the advantage of facilitating an integrated multi-variate analysis of all attributes. We propose a novel technique for transforming categorical data into interpretable numerical feature vectors using Large Language Models (LLMs). The LLMs are used to identify the categorical attributes’ main characteristics and assign numerical values to these characteristics, thus generating a multi-dimensional feature vector. The transformation can be computed fully automatically, but due to the interpretability of the characteristics, it can also be adjusted intuitively by an end user. We provide a respective interactive tool that aims to validate and possibly improve the AI-generated outputs. Having transformed a categorical attribute, we propose novel methods for ordering and co",
+    "source_type": "semantic_scholar",
+    "status": "found"
   },
   "BDIViz: An Interactive Visualization System for Biomedical Schema Matching with LLM-Powered Validation": {
     "title": "BDIViz: An Interactive Visualization System for Biomedical Schema Matching with LLM-Powered Validation",
