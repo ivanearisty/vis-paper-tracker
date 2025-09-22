@@ -158,7 +158,7 @@ cython_debug/
 #  project, please sync your .gitignore with the version in the JetBrains.gitignore template.
 #.idea/
 
-# Project-specific files
-paper_tracking_data/
+# Project-specific files - exclude user data but keep sample
+paper_tracking_data/*.json.bak
+paper_tracking_data/*.tmp
 *.log
-*.csv
