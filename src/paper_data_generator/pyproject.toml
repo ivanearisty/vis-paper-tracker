@@ -10,6 +10,9 @@ dependencies = [
     "requests>=2.32.5",
 ]
 
+[project.scripts]
+paper-data = "paper_data_generator.api:cli"
+
 [dependency-groups]
 dev = [
     "matplotlib>=3.10.6",
@@ -23,3 +26,9 @@ extend = "../../pyproject.toml"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build]
+packages = ["src/paper_data_generator"]
+include = [
+    "src/paper_data_generator/paper_data_generator/vis2025_papers.json",
+]

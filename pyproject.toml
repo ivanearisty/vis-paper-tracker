@@ -12,6 +12,10 @@ members = [
     "src/paper_data_generator",
 ]
 
+[tool.uv.sources]
+paper-data-generator = { workspace = true }
+paper-analyzer = { workspace = true }
+
 [dependency-groups]
 dev = [
     "mypy>=1.18.2",

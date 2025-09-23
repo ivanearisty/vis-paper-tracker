@@ -4,7 +4,12 @@ version = "0.1.0"
 description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
-dependencies = []
+dependencies = [
+	"paper-data-generator>=0.1.0",
+]
+
+[project.scripts]
+paper-analyzer = "paper_analyzer.main:main"
 
 [tool.ruff]
 line-length = 100  # Default formatting width
@@ -14,3 +19,6 @@ extend = "../../pyproject.toml"
 [build-system]
 requires = ["hatchling"]
 build-backend = "hatchling.build"
+
+[tool.hatch.build]
+packages = ["src/paper_analyzer"]

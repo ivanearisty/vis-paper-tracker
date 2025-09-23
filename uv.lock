@@ -528,11 +528,17 @@ wheels = [
 name = "paper-analyzer"
 version = "0.1.0"
 source = { editable = "src/paper_analyzer" }
+dependencies = [
+    { name = "paper-data-generator" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "paper-data-generator", editable = "src/paper_data_generator" }]
 
 [[package]]
 name = "paper-data-generator"
 version = "0.1.0"
-source = { virtual = "src/paper_data_generator" }
+source = { editable = "src/paper_data_generator" }
 dependencies = [
     { name = "beautifulsoup4" },
     { name = "numpy" },
