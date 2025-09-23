@@ -1,3 +1,1 @@
-"""paper_analyzer package."""
-
-__all__ = []
+"""Intentionally left blank."""

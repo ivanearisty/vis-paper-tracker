@@ -162,3 +162,7 @@ cython_debug/
 paper_tracking_data/*.json.bak
 paper_tracking_data/*.tmp
 *.log
+
+# Ruff
+ruff.yml
+.ruff_cache/

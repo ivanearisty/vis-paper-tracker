@@ -1,5 +1,4 @@
-"""
-paper_data_generator.api
+"""paper_data_generator.api.
 
 High-level API and CLI wrapper to ensure paper data is present.
 
@@ -19,9 +18,8 @@ from __future__ import annotations
 
 import argparse
 import json
-from pathlib import Path
 import os
-from typing import Dict, Tuple
+from pathlib import Path
 
 # Local imports
 from .vis_paper_tracker import PaperSearcher
@@ -59,7 +57,7 @@ def _outputs_exist(out_dir: Path) -> bool:
     return (out_dir / "paper_index.json").exists() and (out_dir / "paper_availability.csv").exists()
 
 
-def ensure_data(force: bool = False, update_if_missing: bool = True) -> Tuple[Path, Path]:
+def ensure_data(*, force: bool = False, update_if_missing: bool = True) -> tuple[Path, Path]:
     """Ensure output data exists, generating if necessary.
 
     Args:
@@ -68,6 +66,7 @@ def ensure_data(force: bool = False, update_if_missing: bool = True) -> Tuple[Pa
 
     Returns:
         Tuple of paths: (index_path, csv_path)
+
     """
     out_dir = get_out_dir()
     out_dir.mkdir(parents=True, exist_ok=True)
@@ -85,7 +84,7 @@ def ensure_data(force: bool = False, update_if_missing: bool = True) -> Tuple[Pa
     vis_seed = Path(__file__).with_name("vis2025_papers.json")
     if vis_seed.exists():
         # Load list of dicts, then add to searcher
-        with open(vis_seed, "r", encoding="utf-8") as f:
+        with vis_seed.open(encoding="utf-8") as f:
             papers_list = json.load(f)
         # Each item may not have tracking fields; the add method wraps as PaperInfo
         searcher.add_papers_from_list(papers_list)
@@ -104,16 +103,17 @@ def ensure_data(force: bool = False, update_if_missing: bool = True) -> Tuple[Pa
     return index_path, csv_path
 
 
-def load_index_data() -> Dict:
+def load_index_data() -> dict:
     """Load and return the JSON dict from `paper_index.json` in the out directory.
 
     Returns:
         Dict of paper entries keyed by title. Returns empty dict if not present.
+
     """
     index_path = get_out_dir() / "paper_index.json"
     if not index_path.exists():
         return {}
-    with open(index_path, "r", encoding="utf-8") as f:
+    with index_path.open(encoding="utf-8") as f:
         return json.load(f)
 
 
@@ -132,9 +132,7 @@ def cli(argv: list[str] | None = None) -> int:
     )
     args = parser.parse_args(argv)
 
-    index_path, csv_path = ensure_data(force=args.force, update_if_missing=not args.no_update)
-    print(f"paper_index.json: {index_path}")
-    print(f"paper_availability.csv: {csv_path}")
+    _index_path, _csv_path = ensure_data(force=args.force, update_if_missing=not args.no_update)
     return 0
 
 

@@ -9,6 +9,9 @@ except ImportError:
     except ImportError:
         np = None  # type: ignore
 
+# Schema and builder
+from .schema import validate_data_shape, build_structured_array
+
 # Use the package API from paper_data_generator with a single monorepo-friendly fallback
 try:
     from paper_data_generator.api import ensure_data, load_index_data  # type: ignore
@@ -28,9 +31,14 @@ def to_numpy(force: bool = False, update_if_missing: bool = True):
     """
     # Ensure outputs exist (no-op if already generated and force=False)
     ensure_data(force=force, update_if_missing=update_if_missing)
-    data = load_index_data()
-    if np is not None:
-        # Convert dict of dicts to a flat array of values
-        return np.array(list(data.values()))
-    return data
+    raw = load_index_data()
+
+    # Validate shape strictly and map into dataclass records
+    records = validate_data_shape(raw)
+
+    # Build structured numpy array when numpy is available, else raise for clarity
+    if np is None:
+        raise ImportError("numpy is required by paper-analyzer for typed arrays")
+
+    return build_structured_array(records)
 
