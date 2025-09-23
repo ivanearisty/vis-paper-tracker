@@ -166,3 +166,5 @@ paper_tracking_data/*.tmp
 # Ruff
 ruff.yml
 .ruff_cache/
+test_cache.json
+src/paper_data_generator/out/ml_scores_cache.json

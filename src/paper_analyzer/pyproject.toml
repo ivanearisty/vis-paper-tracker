@@ -5,6 +5,8 @@ description = "Add your description here"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
+	"google-genai>=1.38.0",
+	"google-generativeai>=0.8.5",
 	"paper-data-generator>=0.1.0",
 ]
 
@@ -22,3 +24,6 @@ build-backend = "hatchling.build"
 
 [tool.hatch.build]
 packages = ["src/paper_analyzer"]
+
+[tool.uv.sources]
+paper-data-generator = { workspace = true }
