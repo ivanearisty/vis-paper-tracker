@@ -1,0 +1,25 @@
+[project]
+name = "paper-data-generator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "beautifulsoup4>=4.13.5",
+    "numpy>=2.3.3",
+    "requests>=2.32.5",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.10.6",
+]
+
+[tool.ruff]
+line-length = 100  # Default formatting width
+target-version = "py311"  # Adjust based on actual Python version
+extend = "../../pyproject.toml"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"

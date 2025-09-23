@@ -18,11 +18,18 @@ from pathlib import Path
 import argparse
 import re
 try:
-    import matplotlib.pyplot as plt
+    import matplotlib.pyplot as plt #noqa: F401
     import numpy as np
     MATPLOTLIB_AVAILABLE = True
+    NUMPY_AVAILABLE = True
 except ImportError:
     MATPLOTLIB_AVAILABLE = False
+    NUMPY_AVAILABLE = False
+    try:
+        import numpy as np #noqa: F401
+        NUMPY_AVAILABLE = True
+    except ImportError:
+        pass
 
 
 def load_paper_data(data_dir: str = "paper_tracking_data") -> dict:
@@ -161,6 +168,9 @@ def plot_author_histogram(analysis: dict, filename: str = "author_histogram.png"
         print("Warning: matplotlib not available. Install with: pip install matplotlib")
         return False
 
+    # Import here to ensure availability
+    import matplotlib.pyplot as plt
+    
     author_counts = analysis['author_counts']
     paper_counts = list(author_counts.values())
 
@@ -177,16 +187,21 @@ def plot_author_histogram(analysis: dict, filename: str = "author_histogram.png"
     # Customize the plot
     plt.xlabel('Number of Papers', fontsize=12)
     plt.ylabel('Number of Authors', fontsize=12)
-    plt.title('Distribution of Papers per Author (VIS 2025)', fontsize=14, fontweight='bold')
-    plt.grid(True, alpha=0.3)
-
+    plt.title('Distribution of Papers per Author', fontsize=14)
+    
     # Set x-axis to show integer values
     plt.xticks(range(1, max_papers + 1))
 
     # Add statistics text box
     total_authors = len(author_counts)
-    mean_papers = np.mean(paper_counts)
-    median_papers = np.median(paper_counts)
+    # Calculate basic statistics
+    mean_papers = sum(paper_counts) / len(paper_counts)
+    median_papers = sorted(paper_counts)[len(paper_counts)//2]
+    
+    if NUMPY_AVAILABLE:
+        import numpy as np
+        mean_papers = np.mean(paper_counts)
+        median_papers = np.median(paper_counts)
 
     stats_text = f'Total Authors: {total_authors}\n'
     stats_text += f'Mean Papers/Author: {mean_papers:.2f}\n'
@@ -201,7 +216,7 @@ def plot_author_histogram(analysis: dict, filename: str = "author_histogram.png"
     # Add value labels on top of bars for better readability
     for i, count in enumerate(counts):
         if count > 0:  # Only label non-zero bars
-            plt.text(i + 1, count + 0.1, str(int(count)),
+            plt.text(i + 1, float(count) + 0.1, str(int(count)),
                     ha='center', va='bottom', fontsize=9)
 
     plt.tight_layout()
@@ -236,10 +251,20 @@ def print_histogram_stats(analysis: dict):
         print(f"{papers} paper{'s' if papers != 1 else ''}: {authors} authors ({percentage:.1f}%)")
 
     # Additional statistics
-    print(f"\nStatistics:")
+    print("\nStatistics:")
     print(f"- Total authors: {len(author_counts)}")
-    print(f"- Mean papers per author: {np.mean(paper_counts):.2f}" if MATPLOTLIB_AVAILABLE else f"- Mean papers per author: {sum(paper_counts)/len(paper_counts):.2f}")
-    print(f"- Median papers per author: {np.median(paper_counts):.1f}" if MATPLOTLIB_AVAILABLE else "")
+    
+    # Calculate mean and median with proper availability checks
+    mean_papers = sum(paper_counts) / len(paper_counts)
+    median_papers = sorted(paper_counts)[len(paper_counts)//2]
+    
+    if NUMPY_AVAILABLE:
+        import numpy as np
+        mean_papers = np.mean(paper_counts)
+        median_papers = np.median(paper_counts)
+    
+    print(f"- Mean papers per author: {mean_papers:.2f}")
+    print(f"- Median papers per author: {median_papers:.1f}")
     print(f"- Authors with 1 paper: {count_distribution[1]} ({(count_distribution[1]/len(author_counts)*100):.1f}%)")
     print(f"- Authors with 2+ papers: {len(author_counts) - count_distribution[1]} ({((len(author_counts) - count_distribution[1])/len(author_counts)*100):.1f}%)")
 

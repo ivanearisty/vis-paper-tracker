@@ -35,7 +35,6 @@ from dataclasses import dataclass, asdict
 from pathlib import Path
 import argparse
 import logging
-from urllib.parse import quote_plus
 import re
 from bs4 import BeautifulSoup
 import html
@@ -319,7 +318,6 @@ class PaperSearcher:
 
         current_session = ""
         current_award = ""
-        current_paper_type = "full"
 
         for p in paper_paragraphs:
             # Find the most recent header before this paragraph to establish context
@@ -342,7 +340,7 @@ class PaperSearcher:
 
                 # Extract session information and paper type from header
                 current_session = header_text
-                current_paper_type = self.determine_paper_type(header_text, "")
+                self.determine_paper_type(header_text, "")
 
                 # Parse award information from header text
                 if "Best Paper" in header_text:
@@ -887,11 +885,11 @@ PAPERS FOUND BY DATE
             report += f"- {date_str}: {count} papers\n"
 
         # Add detailed statistics
-        report += f"\nPAPER TYPE BREAKDOWN\n" + "="*20 + "\n"
+        report += "\nPAPER TYPE BREAKDOWN\n" + "="*20 + "\n"
         for paper_type, counts in stats['type_stats'].items():
             report += f"- {paper_type}: {counts['found']}/{counts['total']} found ({counts['found']/counts['total']*100:.1f}%)\n"
 
-        report += f"\nSOURCE BREAKDOWN\n" + "="*16 + "\n"
+        report += "\nSOURCE BREAKDOWN\n" + "="*16 + "\n"
         for source, count in stats['source_stats'].items():
             report += f"- {source}: {count} papers\n"
 
